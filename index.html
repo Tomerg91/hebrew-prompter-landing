@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HebrewPrompter — טלפרומפטר עברית למק | גלילה קולית חכמה</title>
+    <meta name="description"
+        content="טלפרומפטר עברית למק עם גלילה קולית חכמה. תקליטו סרטונים מושלמים מהפעם הראשונה. אפליקציית טלפרומפטר אופליין לחלוטין, ללא ענן, ללא רישום.">
+    <meta name="keywords"
+        content="טלפרומפטר עברית, טלפרומפטר למק, אפליקציית טלפרומפטר, teleprompter hebrew, mac teleprompter, hebrew speech recognition">
+    <link rel="canonical" href="https://hebrewprompter.com/">
+    <link rel="alternate" hreflang="he" href="https://hebrewprompter.com/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="HebrewPrompter — תפסיקו לעשות טייקים מיותרים">
+    <meta property="og:description"
+        content="הטלפרומפטר שעוקב אחרי הקול שלכם בעברית. תקליטו סרטונים מושלמים מהפעם הראשונה.">
+    <meta property="og:url" content="https://hebrewprompter.com/">
+    <meta property="og:image" content="https://hebrewprompter.com/og-image.png">
+    <meta property="og:locale" content="he_IL">
+    <meta property="og:site_name" content="HebrewPrompter">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="HebrewPrompter — תפסיקו לעשות טייקים מיותרים">
+    <meta name="twitter:description"
+        content="הטלפרומפטר שעוקב אחרי הקול שלכם בעברית. תקליטו סרטונים מושלמים מהפעם הראשונה.">
+    <meta name="twitter:image" content="https://hebrewprompter.com/og-image.png">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "HebrewPrompter",
+        "operatingSystem": "macOS",
+        "applicationCategory": "MultimediaApplication",
+        "description": "טלפרומפטר עברית למק עם גלילה קולית חכמה וזיהוי דיבור על המכשיר",
+        "offers": [
+            {
+                "@type": "Offer",
+                "price": "89",
+                "priceCurrency": "USD",
+                "name": "קנייה חד-פעמית"
+            },
+            {
+                "@type": "Offer",
+                "price": "12",
+                "priceCurrency": "USD",
+                "name": "מנוי חודשי"
+            }
+        ],
+        "inLanguage": "he",
+        "termsOfService": "https://hebrewprompter.com/terms.html",
+        "privacyPolicy": "https://hebrewprompter.com/privacy.html"
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+        rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23007AFF'/><text y='70' x='50' text-anchor='middle' font-size='60' fill='white' font-family='serif'>HP</text></svg>">
+    <link rel="apple-touch-icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23007AFF'/><text y='70' x='50' text-anchor='middle' font-size='60' fill='white' font-family='serif'>HP</text></svg>">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">דלגו לתוכן הראשי</a>
+    <div class="glow-top"></div>
+    <div class="glow-bottom"></div>
+
+    <nav class="glass-nav">
+        <div class="container">
+            <div class="logo">Hebrew<span>Prompter</span></div>
+            <ul class="nav-links">
+                <li><a href="#how-it-works">איך זה עובד</a></li>
+                <li><a href="#features">פיצ'רים</a></li>
+                <li><a href="#setups">מצבי עבודה</a></li>
+                <li><a href="#pricing">מחירים</a></li>
+                <li><a href="#faq">שאלות</a></li>
+                <li><a href="#download" class="btn btn-secondary btn-small">התחילו בחינם</a></li>
+            </ul>
+            <button class="hamburger" aria-label="תפריט ניווט" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="mobile-nav-overlay"></div>
+            <div class="mobile-nav">
+                <ul>
+                    <li><a href="#how-it-works">איך זה עובד</a></li>
+                    <li><a href="#setups">מצבי עבודה</a></li>
+                    <li><a href="#features">פיצ'רים</a></li>
+                    <li><a href="#pricing">מחירים</a></li>
+                    <li><a href="#faq">שאלות</a></li>
+                    <li><a href="#download" class="btn btn-primary" style="margin-top: 1rem;">התחילו בחינם</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container" data-reveal>
+            <h1><span class="ghost">תפסיקו לעשות</span> <br> טייקים <span>מיותרים</span></h1>
+            <p>הטלפרומפטר שעוקב אחרי הקול שלכם בעברית — תקליטו סרטונים מושלמים מהפעם הראשונה. ללא ענן, ללא רישום, ללא
+                פשרות.</p>
+            <div class="hero-actions">
+                <a href="#pricing" class="btn btn-primary">התחילו 7 ימי נסיון בחינם</a>
+                <a href="#how-it-works" class="btn btn-secondary">איך זה עובד?</a>
+            </div>
+            <div class="demo-video-container" data-reveal>
+                <div class="demo-animated-mockup">
+                    <div class="mockup-titlebar">
+                        <div class="mockup-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <div class="mockup-title">HebrewPrompter</div>
+                    </div>
+                    <div class="mockup-content">
+                        <div class="mockup-scroll-track">
+                            <span class="mockup-word done">שלום</span>
+                            <span class="mockup-word done">לכולם,</span>
+                            <span class="mockup-word done">היום</span>
+                            <span class="mockup-word done">אנחנו</span>
+                            <span class="mockup-word active">נדבר</span>
+                            <span class="mockup-word">על</span>
+                            <span class="mockup-word">הדרך</span>
+                            <span class="mockup-word">הטובה</span>
+                            <span class="mockup-word">ביותר</span>
+                            <span class="mockup-word">להציג</span>
+                            <span class="mockup-word">מול</span>
+                            <span class="mockup-word">מצלמה</span>
+                            <span class="mockup-word">בביטחון</span>
+                            <span class="mockup-word">ובמקצועיות</span>
+                            <span class="mockup-word">מלאה.</span>
+                        </div>
+                    </div>
+                    <div class="mockup-mic-indicator">
+                        <div class="mic-bar"></div>
+                        <div class="mic-bar"></div>
+                        <div class="mic-bar"></div>
+                        <div class="mic-bar"></div>
+                        <div class="mic-bar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <div class="trust-bar">
+            <div class="container">
+                <div class="trust-items">
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="2" />
+                            <path d="M8 12l3 3 5-5" />
+                        </svg>
+                        <span>100% אופליין</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        <span>ללא רישום</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="2" y1="2" x2="22" y2="22" />
+                            <path d="M8.5 16.5a5 5 0 0 1 7 0" />
+                            <path d="M2 8.82a15 15 0 0 1 4.17-2.65" />
+                            <path d="M10.66 5c4.01-.36 8.14.9 11.34 3.76" />
+                        </svg>
+                        <span>ללא ענן</span>
+                    </div>
+                    <div class="trust-item">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="3" width="20" height="14" rx="2" />
+                            <line x1="8" y1="21" x2="16" y2="21" />
+                            <line x1="12" y1="17" x2="12" y2="21" />
+                        </svg>
+                        <span>macOS בלבד</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- TODO: Uncomment and fill in when testimonials are available
+    <section id="social-proof" class="social-proof-section">
+        <div class="container">
+            <span class="section-label" data-reveal>מה אומרים עלינו</span>
+            <h2 class="section-title" data-reveal>אלפי יוצרים <span class="ghost">כבר משתמשים</span></h2>
+            <div class="testimonials-grid" data-reveal>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"ציטוט כאן"</p>
+                    <div class="testimonial-author">
+                        <strong>שם</strong>
+                        <span>תפקיד</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    -->
+
+        <section id="how-it-works" class="how-it-works">
+            <div class="container">
+                <span class="section-label" data-reveal>איך זה עובד</span>
+                <h2 class="section-title" data-reveal>שלושה צעדים פשוטים <br> <span class="ghost">וזהו, אתם
+                        באוויר.</span></h2>
+                <div class="steps-grid" data-reveal>
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-image">
+                            <img src="step_paste.png" alt="הדביקו את התסריט">
+                        </div>
+                        <h3>הדביקו את התסריט</h3>
+                        <p>העתיקו את הטקסט שלכם לעורך המובנה או ייבאו קובץ טקסט.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-image">
+                            <img src="step_speak.png" alt="התחילו לדבר">
+                        </div>
+                        <h3>התחילו לדבר</h3>
+                        <p>לחצו על הפעלה והתחילו לדבר — האפליקציה מזהה את הקול שלכם בעברית.</p>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-image">
+                            <img src="step_follow_new.png" alt="הצגה בקצב שלכם">
+                        </div>
+                        <h3>הצגה בקצב שלכם</h3>
+                        <p>טכנולוגיית ה-Voice-Tracking החכמה שלנו מבטיחה שהטקסט תמיד ימתין לכם, לא להיפך.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features">
+            <div class="container">
+                <span class="section-label" data-reveal>להציג בטבעיות, ללא הסחות דעת</span>
+                <h2 class="section-title" data-reveal>כל מה שצריך <br> <span class="ghost">להופעה מושלמת</span></h2>
+
+                <div class="features-grid">
+                    <div class="feature-card" data-reveal>
+                        <div class="icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z" />
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+                                <line x1="12" y1="19" x2="12" y2="22" />
+                            </svg></div>
+                        <h3>גלילה מופעלת קול</h3>
+                        <p>הטקסט נגלל בזמן שאתם מדברים ועוצר כשאתם עוצרים.</p>
+                    </div>
+                    <div class="feature-card" data-reveal>
+                        <div class="icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24" />
+                                <line x1="1" y1="1" x2="23" y2="23" />
+                            </svg></div>
+                        <h3>מוסתר מאחרים</h3>
+                        <p>בזמן שיתוף מסך, רק אתם יכולים לראות את הטלפרומפטר.</p>
+                    </div>
+                    <div class="feature-card" data-reveal>
+                        <div class="icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                                <circle cx="12" cy="13" r="4" />
+                            </svg></div>
+                        <h3>ממוקם ליד המצלמה</h3>
+                        <p>התוכן מופיע ישירות מתחת למצלמה. קשר עין טוב יותר, הגשה טבעית יותר.</p>
+                    </div>
+                    <div class="feature-card" data-reveal>
+                        <div class="icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg></div>
+                        <h3>ספירה לאחור</h3>
+                        <p>התכוננו עם טיימר שנותן לכם זמן להתארגן לפני שאתם מתחילים להציג.</p>
+                    </div>
+                    <div class="feature-card" data-reveal>
+                        <div class="icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                            </svg></div>
+                        <h3>משוב קולי ויזואלי</h3>
+                        <p>חיווי המגיב לעוצמת הקול שלכם, עוזר לכם לנטר את רמת הדיבור.</p>
+                    </div>
+                    <div class="feature-card" data-reveal>
+                        <div class="icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7" />
+                                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z" />
+                            </svg></div>
+                        <h3>עורך מובנה</h3>
+                        <p>צרו ועירכו את התסריטים למצגות שלכם ישירות באפליקציה — הכל במקום אחד.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="setups" class="setups-section">
+            <div class="container">
+                <span class="section-label" data-reveal>מצבי עבודה</span>
+                <h2 class="section-title" data-reveal>אותו בטחון עצמי, <br> <span class="ghost">בכל סביבת עבודה.</span>
+                </h2>
+                <div class="setups-grid" data-reveal>
+                    <div class="setup-card">
+                        <div class="setup-illustration">
+                            <svg width="100%" height="120" viewBox="0 0 320 120" fill="none">
+                                <rect x="40" y="10" width="240" height="160" rx="12" stroke="rgba(255,255,255,0.15)"
+                                    stroke-width="1.5" fill="rgba(255,255,255,0.02)" />
+                                <rect x="140" y="10" width="40" height="14" rx="7" fill="rgba(255,255,255,0.1)" />
+                                <circle cx="160" cy="17" r="3" fill="rgba(0,122,255,0.6)" />
+                                <rect x="80" y="30" width="160" height="24" rx="6" fill="rgba(0,122,255,0.12)"
+                                    stroke="rgba(0,122,255,0.3)" stroke-width="1" />
+                                <text x="160" y="46" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="10"
+                                    font-family="Assistant, sans-serif">הטקסט שלכם כאן</text>
+                            </svg>
+                        </div>
+                        <h3>Prompter בתוך ה-Notch</h3>
+                        <p>ממוקם בדיוק לצד המצלמה, עוזר לכם לשמור על קשר עין טבעי בשיחות, מצגות או הקלטות.</p>
+                    </div>
+                    <div class="setup-card">
+                        <div class="setup-illustration">
+                            <svg width="100%" height="120" viewBox="0 0 320 120" fill="none">
+                                <rect x="40" y="10" width="240" height="160" rx="12" stroke="rgba(255,255,255,0.15)"
+                                    stroke-width="1.5" fill="rgba(255,255,255,0.02)" />
+                                <rect x="60" y="50" width="140" height="80" rx="8" fill="rgba(0,122,255,0.08)"
+                                    stroke="rgba(0,122,255,0.3)" stroke-width="1" />
+                                <text x="130" y="78" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="10"
+                                    font-family="Assistant, sans-serif">חלון צף</text>
+                                <circle cx="75" cy="60" r="4" fill="rgba(255,95,87,0.8)" />
+                                <circle cx="87" cy="60" r="4" fill="rgba(254,188,46,0.8)" />
+                                <circle cx="99" cy="60" r="4" fill="rgba(40,200,64,0.8)" />
+                                <path d="M190 60 L210 60 M200 50 L200 70" stroke="rgba(255,255,255,0.2)"
+                                    stroke-width="1.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                        <h3>חלון צף (Floating Window)</h3>
+                        <p>מקמו את הטלפרומפטר בכל מקום על המסך ושנו את הגודל שלו באופן חופשי.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="workflow" class="workflow-section">
+            <div class="container">
+                <span class="section-label" data-reveal>בשביל זרימת העבודה שלכם</span>
+                <h2 class="section-title" data-reveal>למי זה מתאים?</h2>
+                <div class="workflow-grid" data-reveal>
+                    <div class="workflow-card">
+                        <div class="workflow-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="23 7 16 12 23 17 23 7" />
+                                <rect x="1" y="5" width="15" height="14" rx="2" />
+                            </svg></div>
+                        <h3>יוצרי תוכן</h3>
+                        <p>נמאס לכם לעשות 15 טייקים על כל סרטון? הכניסו את התסריט והקליטו ביוטיוב, טיקטוק או אינסטגרם
+                            מהפעם הראשונה.</p>
+                    </div>
+                    <div class="workflow-card">
+                        <div class="workflow-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="3" width="20" height="14" rx="2" />
+                                <line x1="8" y1="21" x2="16" y2="21" />
+                                <line x1="12" y1="17" x2="12" y2="21" />
+                            </svg></div>
+                        <h3>אנשי מקצוע</h3>
+                        <p>הציגו בביטחון בישיבות צוות, מצגות להנהלה או עדכונים שבועיים — בלי לשכוח את הנקודות המרכזיות.
+                        </p>
+                    </div>
+                    <div class="workflow-card">
+                        <div class="workflow-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                                <circle cx="12" cy="7" r="4" />
+                            </svg></div>
+                        <h3>מחפשי עבודה</h3>
+                        <p>הכינו תשובות מראש לראיון וידאו והגישו אותן בטבעיות — בלי שהמראיין ירגיש שאתם קוראים.</p>
+                    </div>
+                    <div class="workflow-card">
+                        <div class="workflow-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                            </svg></div>
+                        <h3>מרצים ומדריכים</h3>
+                        <p>העבירו קורסים אונליין, וובינרים והרצאות מובנות — עם מבנה מדויק ותזמון מושלם בכל פעם.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="privacy" class="privacy-section">
+            <div class="container">
+                <div class="privacy-container" data-reveal>
+                    <div class="privacy-image">
+                        <img src="privacy_shield.png" alt="אבטחה ופרטיות">
+                    </div>
+                    <div class="privacy-content">
+                        <h2><span class="ghost">הפרטיות שלך</span> <br> היא בראש סדר העדיפויות</h2>
+                        <p>אנחנו ב-HebrewPrompter מאמינים שהתוכן שלכם הוא שלכם בלבד. האפליקציה משתמשת בטכנולוגיית זיהוי
+                            הדיבור
+                            של אפל שרצה ישירות על ה-Mac שלכם.</p>
+                        <div class="privacy-grid">
+                            <div class="privacy-item"><span>✅</span> ללא רישום</div>
+                            <div class="privacy-item"><span>✅</span> ללא ענן</div>
+                            <div class="privacy-item"><span>✅</span> עבודה אופליין</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pricing" class="pricing-section">
+            <div class="container">
+                <span class="section-label" data-reveal>מחירים</span>
+                <h2 class="section-title" data-reveal>התחילו בחינם, <br> <span class="ghost">שדרגו כשתרצו</span></h2>
+                <p class="pricing-subtitle" data-reveal>נסו את HebrewPrompter למשך 7 ימים בחינם. בלי כרטיס אשראי.</p>
+
+                <div class="pricing-grid" data-reveal>
+                    <div class="pricing-card">
+                        <div class="pricing-badge">נסיון חינם</div>
+                        <h3>התנסות</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">$0</span>
+                            <span class="price-period">ל-7 ימים</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><span>✓</span> כל הפיצ'רים זמינים</li>
+                            <li><span>✓</span> בלי כרטיס אשראי</li>
+                            <li><span>✓</span> בלי התחייבות</li>
+                        </ul>
+                        <a href="https://github.com/tomergalansky/HebrewPrompter/releases/latest"
+                            class="btn btn-secondary pricing-btn">הורידו עכשיו</a>
+                    </div>
+
+                    <div class="pricing-card pricing-card-featured">
+                        <div class="pricing-badge pricing-badge-featured">הכי משתלם</div>
+                        <h3>קנייה חד-פעמית</h3>
+                        <div class="pricing-price">
+                            <span class="price-original">$144</span>
+                            <span class="price-amount">$89</span>
+                            <span class="price-period">לכל החיים</span>
+                        </div>
+                        <p class="pricing-savings">חסכו $55+ לעומת מנוי חודשי</p>
+                        <ul class="pricing-features">
+                            <li><span>✓</span> רישיון לצמיתות</li>
+                            <li><span>✓</span> עד 3 מכשירים</li>
+                            <li><span>✓</span> כל העדכונים העתידיים</li>
+                            <li><span>✓</span> תמיכה בעדיפות</li>
+                            <li><span>✓</span> 14 יום אחריות החזר כספי</li>
+                        </ul>
+                        <!-- TODO: Replace YOUR_ORG with your actual Polar.sh organization name -->
+                        <a href="https://polar.sh/YOUR_ORG/products/hebrewprompter?price=onetime"
+                            class="btn btn-primary pricing-btn">רכישה</a>
+                    </div>
+
+                    <div class="pricing-card">
+                        <div class="pricing-badge">גמישות מקסימלית</div>
+                        <h3>מנוי חודשי</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">$12</span>
+                            <span class="price-period">לחודש</span>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><span>✓</span> גישה מלאה לאפליקציה</li>
+                            <li><span>✓</span> עד 3 מכשירים</li>
+                            <li><span>✓</span> ביטול בכל עת</li>
+                        </ul>
+                        <!-- TODO: Replace YOUR_ORG with your actual Polar.sh organization name -->
+                        <a href="https://polar.sh/YOUR_ORG/products/hebrewprompter?price=subscription"
+                            class="btn btn-secondary pricing-btn">התחילו מנוי</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section">
+            <div class="container">
+                <span class="section-label" data-reveal>שאלות נפוצות</span>
+                <h2 class="section-title" data-reveal>יש שאלות? <br> <span class="ghost">יש תשובות.</span></h2>
+
+                <div class="faq-list" data-reveal>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>למי HebrewPrompter מתאים?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>ליוצרי תוכן, אנשי מקצוע, מחפשי עבודה, מרצים וכל מי שצריך להופיע מול מצלמה בביטחון
+                                ובמקצועיות.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>תהיה גרסת Windows?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>לא כרגע. HebrewPrompter נבנה במיוחד עבור macOS כדי לנצל את עיצוב ה-Notch והיכולות המובנות
+                                של
+                                המערכת.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>מה אם אני מאבד את המקום בזמן ההצגה?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>אין בעיה. תוכלו לעצור מיד על ידי מעבר עם העכבר מעל החלון, לגלול ידנית או להשתמש בקיצורי
+                                מקלדת.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>זה עובד על שני מסכים?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>כן. הטלפרומפטר עובד על כל מסך שממנו מפעילים אותו. הוא מופיע מעל כל האפליקציות, גם במצב
+                                מסך
+                                מלא.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>זה עובד על מקבוקים מבוססי אינטל?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>כן. HebrewPrompter עובד גם על מקבוקים עם מעבדי Intel וגם על Apple Silicon גרסה 14.0
+                                ומעלה.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>כמה מדויק זיהוי הדיבור בעברית?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>HebrewPrompter משתמש במנוע זיהוי הדיבור של Apple שרץ על המכשיר. הדיוק גבוה מאוד בעברית
+                                מדוברת רגילה, והאפליקציה משתמשת בהתאמה חכמה בשלושה שלבים (מדויק, הכלה, ופאזי) כדי לעקוב
+                                אחרי המיקום שלכם גם אם הזיהוי לא מושלם.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>זה עובד עם Zoom / Google Meet?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>בהחלט. הטלפרומפטר מופיע כחלון צף מעל כל אפליקציה, כולל Zoom, Google Meet, Teams ועוד.
+                                בנוסף, הוא מוסתר אוטומטית בזמן שיתוף מסך — כך שרק אתם רואים אותו.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>מה קורה אחרי תקופת הנסיון?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>אחרי 7 ימי הנסיון החינמיים, תוכלו לבחור בין קנייה חד-פעמית לרישיון לצמיתות או מנוי חודשי
+                                גמיש. אין חיוב אוטומטי בסיום הנסיון.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>יש מדיניות החזר כספי?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>כן. אנחנו מציעים 14 יום אחריות החזר כספי מלאה, ללא שאלות. אם HebrewPrompter לא מתאים לכם,
+                                פשוט פנו אלינו ונחזיר לכם את הכסף.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            <span>האם זה תומך בניקוד?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>כן. HebrewPrompter תומך בטקסט עם ניקוד ובלי ניקוד. המערכת מנרמלת אוטומטית את הניקוד לצורך
+                                התאמה קולית מדויקת, כך שהתצוגה נשארת עם ניקוד מלא בזמן שהעקיבה עובדת חלק.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="download">
+        <div class="container">
+            <div class="footer-cta" data-reveal>
+                <h2><span class="ghost">מוכנים להקליט</span> <br> כמו מקצוענים?</h2>
+                <a href="#pricing" class="btn btn-primary">התחילו 7 ימי נסיון בחינם</a>
+                <p style="margin-top: 1.5rem; color: var(--text-dim);">מתאים ל-macOS Sonoma (14.0) ומעלה · ללא כרטיס
+                    אשראי</p>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-logo">Hebrew<span>Prompter</span></div>
+                <ul class="footer-links">
+                    <li><a href="#features">פיצ'רים</a></li>
+                    <li><a href="/privacy.html">מדיניות פרטיות</a></li>
+                    <li><a href="/terms.html">תנאי שימוש</a></li>
+                    <li><a href="/eula.html">הסכם רישיון</a></li>
+                    <li><a href="mailto:contact@hebrewprompter.com">צור קשר</a></li>
+                </ul>
+                <p class="copyright">&copy; 2026 HebrewPrompter. כל הזכויות שמורות.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
